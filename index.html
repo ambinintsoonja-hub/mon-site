@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visualisation des animes et des mangas</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo"> Anime & Manga Vision</h1>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#genres">Genres</a></li>
+                    <li><a href="#animes">Animés</a></li>
+                    <li><a href="#mangas">Mangas</a></li>
+                    <li><a href="#a-propos">À propos</a></li>
+                    <li><a href="membres.html">Membres</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Section d'accueil -->
+        <section id="accueil" class="hero">
+            <div class="container">
+                <h2>Découvrez les meilleurs animés et mangas</h2>
+                <p>Une sélection visuelle des œuvres les plus marquantes en monde des animes et des mangas.</p>
+            </div>
+        </section>
+
+        <!-- Section GENRES avec les 4 genres differents -->
+        <section id="genres" class="section bg-dark">
+            <div class="container">
+                <h2 class="section-title">Genres d'animés</h2>
+                <div class="cards-grid">
+                    <!-- Carte Romance -->
+                    <article class="card genre-card">
+                        <div class="card-image"><img src="romance.jpg" alt=""></div>
+                        <h3>Romance</h3>
+                        <p class="card-description">Your Lie in April, Toradora, Clannad... Des histoires d'amour touchantes.</p>
+                    </article>
+                    <!-- Carte Aventure -->
+                    <article class="card genre-card">
+                        <div class="card-image"><img src="aventure (2).jpg" alt=""></div>
+                        <h3>Aventure</h3>
+                        <p class="card-description">One Piece, Hunter x Hunter, Made in Abyss... Explorez des mondes fantastiques.</p>
+                    </article>
+                    <!-- Carte Isekai -->
+                    <article class="card genre-card">
+                        <div class="card-image"><img src="isekai.jpg" alt=""></div>
+                        <h3>Isekai</h3>
+                        <p class="card-description">Re:Zero, Sword Art Online, Mushoku Tensei... Transportés dans un autre monde.</p>
+                    </article>
+                    <!-- Carte Assassin -->
+                    <article class="card genre-card">
+                        <div class="card-image"><img src="images (5).jpeg" alt=""></div>
+                        <h3>Assassin</h3>
+                        <p class="card-description">Akame ga Kill!, Hunter x Hunter (Zoldick), Assassination Classroom... Experts en arts mortels.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Animés -->
+        <section id="animes" class="section">
+            <div class="container">
+                <h2 class="section-title">Animés populaires</h2>
+                <div class="cards-grid">
+                    <!-- Carte Naruto et épisodes -->
+                    <article class="card">
+                        <div class="card-image" style="background-image: url(naruto\ \(2\).jpg)"></div>
+                        <h3>Naruto</h3>
+                        <p class="card-description">Les aventures d'un jeune ninja déterminé à devenir Hokage.</p>
+                        <!-- Album par épisodes -->
+                        <div class="episodes-carousel">
+                            <h4>Épisodes clés</h4>
+                            <div class="carousel-track">
+                                <div class="episode-thumb"><span>1</span>Entrée en scène</div>
+                                <div class="episode-thumb"><span>48</span>Examen Chunin</div>
+                                <div class="episode-thumb"><span>133</span>Larmes</div>
+                                <div class="episode-thumb"><span>175</span>Sauvetage</div>
+                                <div class="episode-thumb"><span>322</span>Combat final</div>
+                            </div>
+                        </div>
+                        <div class="rating">
+                            <span>Note :</span>
+                            <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+                            <span>85%</span>
+                        </div>
+                    </article>
+
+                    <!-- Carte Attack on Titan et épisodes -->
+                    <article class="card"> 
+                        <div class="card-image"style="background-image: url(Attack.jpg)"></div>
+                        <h3>Attack on Titan</h3>
+                        <p class="card-description">L'humanité se bat pour sa survie face à des créatures géantes.</p>
+                        <div class="episodes-carousel">
+                            <h4>Épisodes marquants</h4>
+                            <div class="carousel-track">
+                                <div class="episode-thumb"><span>1</span>À toi</div>
+                                <div class="episode-thumb"><span>7</span>Petite lame</div>
+                                <div class="episode-thumb"><span>31</span>Rôdeur</div>
+                                <div class="episode-thumb"><span>54</span>Guerrier</div>
+                                <div class="episode-thumb"><span>80</span>L'aube</div>
+                            </div>
+                        </div>
+                        <div class="rating">
+                            <span>Note :</span>
+                            <div class="progress-bar"><div class="progress" style="width: 92%;"></div></div>
+                            <span>92%</span>
+                        </div>
+                    </article>
+
+                    <!-- Carte One Piece et épisodes -->
+                    <article class="card">
+                        <div class="card-image" style="background-image: url(one\ piece.jpg)"></div>
+                        <h3>One Piece</h3>
+                        <p class="card-description">L'épopée de Luffy et son équipage à la recherche du One Piece.</p>
+                        <div class="episodes-carousel">
+                            <h4>Épisodes cultes</h4>
+                            <div class="carousel-track">
+                                <div class="episode-thumb"><span>37</span>Baratie</div>
+                                <div class="episode-thumb"><span>151</span>Alabasta</div>
+                                <div class="episode-thumb"><span>309</span>Enies Lobby</div>
+                                <div class="episode-thumb"><span>483</span>Impel Down</div>
+                                <div class="episode-thumb"><span>1000</span>Rêves</div>
+                            </div>
+                        </div>
+                        <div class="rating">
+                            <span>Note :</span>
+                            <div class="progress-bar"><div class="progress" style="width: 90%;"></div></div>
+                            <span>90%</span>
+                        </div>
+                    </article>
+
+                    <!-- Carte Demon Slayer et épisodes -->
+                    <article class="card">
+                        <div class="card-image" style="background-image: url(demon.jpg )"></div>
+                        <h3>Demon Slayer</h3>
+                        <p class="card-description">Tanjiro lutte pour sauver sa sœur devenue un démon.</p>
+                        <div class="episodes-carousel">
+                            <h4>Épisodes intenses</h4>
+                            <div class="carousel-track">
+                                <div class="episode-thumb"><span>1</span>Mizunoto</div>
+                                <div class="episode-thumb"><span>19</span>Danse du feu</div>
+                                <div class="episode-thumb"><span>22</span>Entraînement des piliers</div>
+                                <div class="episode-thumb"><span>30</span>Attaque de Muzan</div>
+                            </div>
+                        </div>
+                        <div class="rating">
+                            <span>Note :</span>
+                            <div class="progress-bar"><div class="progress" style="width: 96%;"></div></div>
+                            <span>96%</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Mangas -->
+        <section id="mangas" class="section bg-light">
+            <div class="container">
+                <h2 class="section-title">Mangas à lire absolument</h2>
+                <div class="cards-grid">
+                    <!-- Carte 1 -->
+                    <article class="card">
+                        <div class="card-image" style="background-image: url(berserk\ \(2\).jpg);"></div>
+                        <h3>Berserk</h3>
+                        <p class="card-description">Un sombre récit médiéval où Guts poursuit sa quête de vengeance.</p>
+                        <div class="rating">
+                            <span>Note :</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 95%;"></div>
+                            </div>
+                            <span>95%</span>
+                        </div>
+                    </article>
+                    <!-- Carte 2 -->
+                    <article class="card">
+                        <div class="card-image" style="background-image: url(monster\ \(2\).jpg);"></div>
+                        <h3>Monster</h3>
+                        <p class="card-description">Un neurochirurgien traque un tueur en série qu'il a sauvé.</p>
+                        <div class="rating">
+                            <span>Note :</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 93%;"></div>
+                            </div>
+                            <span>93%</span>
+                        </div>
+                    </article>
+                    <!-- Carte 3 -->
+                    <article class="card">
+                        <div class="card-image" style="background-image: url(death\ note.jpg);"></div>
+                        <h3>Death Note</h3>
+                        <p class="card-description">Un lycéen obtient un cahier qui tue quiconque dont le nom y est inscrit.</p>
+                        <div class="rating">
+                            <span>Note :</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 89%;"></div>
+                            </div>
+                            <span>89%</span>
+                        </div>
+                    </article>
+                    <!-- Carte 4 -->
+                    <article class="card">
+                        <div class="card-image" style="background-image: url(vagabon.jpg);"></div>
+                        <h3>Vagabond</h3>
+                        <p class="card-description">La vie du célèbre samouraï Miyamoto Musashi.</p>
+                        <div class="rating">
+                            <span>Note :</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 91%;"></div>
+                            </div>
+                            <span>91%</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section À propos -->
+        <section id="a-propos" class="section">
+            <div class="container">
+                <h2 class="section-title">À propos de ce site</h2>
+                <p>Ce site a été créé pour présenter visuellement une sélection des animés et des mangas, avec leurs notes respectives et les cartes des mangas </p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Anime & Manga Vision. Tous droits réservés.</p>
+        </div>
+    </footer>
+</body>
+</html>
